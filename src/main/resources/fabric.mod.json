@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpclipper",
+  "version": "${version}",
+  "name": "PvP Clipper",
+  "description": "Client-side gameplay capture with rolling clip modes.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pvpclipper.PvpClipperClient"],
+    "modmenu": ["dev.pvpclipper.ModMenuIntegration"]
+  },
+  "mixins": ["pvpclipper.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.2", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" },
+  "suggests": { "modmenu": "*", "vulkanmod": "*" }
+}
